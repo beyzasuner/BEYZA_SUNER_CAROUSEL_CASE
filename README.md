@@ -1,0 +1,1 @@
+![Ana sayfa ekran görüntüsü](assets/ebebek.jpg)
